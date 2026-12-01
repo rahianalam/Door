@@ -55,12 +55,13 @@
                 <div class="footer-col footer-col-links">
                     <h4 class="footer-col-title"><?php esc_html_e('Quick Links', 'dooroora'); ?></h4>
                     <ul class="footer-quick-links">
-                        <li><a href="<?php echo esc_url(home_url('/about/')); ?>"><?php esc_html_e('About Us', 'dooroora'); ?></a></li>
-                        <li><a href="<?php echo esc_url(home_url('/contact/')); ?>"><?php esc_html_e('Contact Us', 'dooroora'); ?></a></li>
-                        <li><a href="<?php echo esc_url(home_url('/terms-conditions/')); ?>"><?php esc_html_e('Terms & Conditions', 'dooroora'); ?></a></li>
-                        <li><a href="<?php echo esc_url(home_url('/privacy-policy/')); ?>"><?php esc_html_e('Privacy Policy', 'dooroora'); ?></a></li>
-                        <li><a href="<?php echo esc_url(home_url('/editorial-policy/')); ?>"><?php esc_html_e('Editorial Policy', 'dooroora'); ?></a></li>
-                        <li><a href="<?php echo esc_url(home_url('/sitemap.xml')); ?>"><?php esc_html_e('HTML Sitemap', 'dooroora'); ?></a></li>
+                        <li><a href="<?php echo esc_url(home_url('/about')); ?>"><?php esc_html_e('About Us', 'dooroora'); ?></a></li>
+                        <li><a href="<?php echo esc_url(home_url('/contact-us')); ?>"><?php esc_html_e('Contact Us', 'dooroora'); ?></a></li>
+                        <li><a href="<?php echo esc_url(home_url('/terms-conditions')); ?>"><?php esc_html_e('Terms & Conditions', 'dooroora'); ?></a></li>
+                        <li><a href="<?php echo esc_url(home_url('/privacy-policy')); ?>"><?php esc_html_e('Privacy Policy', 'dooroora'); ?></a></li>
+                        <li><a href="<?php echo esc_url(home_url('/disclaimer')); ?>"><?php esc_html_e('Disclaimer', 'dooroora'); ?></a></li>
+                        <li><a href="<?php echo esc_url(home_url('/editorial-policy')); ?>"><?php esc_html_e('Editorial Policy', 'dooroora'); ?></a></li>
+                        <li><a href="<?php echo esc_url(home_url('/sitemap.html')); ?>"><?php esc_html_e('HTML Sitemap', 'dooroora'); ?></a></li>
                     </ul>
                 </div>
 
